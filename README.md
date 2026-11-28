@@ -205,65 +205,44 @@ IndicWhisper had the lowest overall and boundary WER on this subset. Among the W
 
 ## Agile delivery in Jira
 
-[Open the SwitchBoard Jira backlog (SWIT, board 304)](https://bennett-team-ectibmpa.atlassian.net/jira/software/projects/SWIT/boards/304/backlog)
+SwitchBoard used Scrum to organize 12 product stories across four sprints and four epics. The team also completed eight Jira lab tasks covering reporting, automation, and workflow setup.
 
-**Product goal.** Preserve the right words when speakers switch between Hindi and English mid-sentence. The team divided the work into **four Scrum sprints**, **four epics**, and **12 product stories** with **75 estimated story points**. Eight separate Jira lab tasks tracked Agile practices. The **23 November 2026 Bennett University review** recorded all 12 product stories as Done.
+[Open the SwitchBoard Jira backlog (SWIT)](https://bennett-team-ectibmpa.atlassian.net/jira/software/projects/SWIT/boards/304/backlog)
 
-| Sprint | Epic | Stories | Goal and work delivered | Board state at review |
-| --- | --- | --- | --- | --- |
-| 1 | SWIT-1 · Speech Dataset Preparation | SWIT-5–7 | Collect Hindi–English recordings and reference transcripts, normalize spelling, and tag words by language. | Closed |
-| 2 | SWIT-2 · ASR Baselines | SWIT-8–10 | Implement Whisper, wav2vec2 XLS-R, and IndicWhisper baselines. | Closed |
-| 3 | SWIT-3 · Model Adaptation | SWIT-11–13 | Prepare model inputs, fine-tune Whisper with LoRA, and train language prediction. | Closed |
-| 4 | SWIT-4 · Evaluation and Demo | SWIT-14–16 | Evaluate transcription errors overall and at switch points, then build the side-by-side microphone demo. | Active |
+### Sprint 1 — Speech Dataset Preparation
 
-The table records the board state on 23 November. The linked backlog shows the current state.
+- [SWIT-5](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-5) — Collect public Hindi-English speech datasets
+- [SWIT-6](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-6) — Record and transcribe mixed-language speech
+- [SWIT-7](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-7) — Normalize transcripts and label token languages
 
-### Sprint 4 delivery
+### Sprint 2 — ASR Baselines
 
-The review listed three high-priority stories assigned to Fairy Tyagi, totaling **21 estimated story points**. All three were marked Done.
+- [SWIT-8](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-8) — Implement Whisper baseline transcription
+- [SWIT-9](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-9) — Implement Wav2Vec2 XLSR baseline
+- [SWIT-10](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-10) — Implement IndicWhisper baseline
 
-| Issue | Scope |
-| --- | --- |
-| [SWIT-14](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-14) | Calculate overall word error rate (WER) and character error rate (CER). |
-| [SWIT-15](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-15) | Analyze boundary WER, Code-Mixing Index, and speaker-level errors. |
-| [SWIT-16](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-16) | Build a side-by-side microphone transcription demo. |
+### Sprint 3 — Model Adaptation
 
-### Agile practices and reporting
+- [SWIT-11](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-11) — Prepare Whisper-small training inputs
+- [SWIT-12](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-12) — Fine-tune Whisper small using LoRA
+- [SWIT-13](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-13) — Train auxiliary token language prediction
 
-| Jira issue | Practice | What it tracks | Status |
-| --- | --- | --- | --- |
-| SWIT-17 | Scrum and Kanban | Compare sprint commitments with continuous flow. | Done |
-| [SWIT-18](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-18), [SWIT-19](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-19) | Sprint and flow reports | Review burndown, velocity, cumulative flow, and cycle time with the Control Chart. | Done |
-| SWIT-20–22 | Automation and reporting | Configure automation rules, saved JQL filters, a filter subscription, and a dashboard. | Done |
-| SWIT-23–24 | Workflow controls | Customize statuses, transitions, conditions, and validators. | Done |
+### Sprint 4 — Evaluation and Demo
 
-### Sprint review walkthrough
+- [SWIT-14](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-14) — Calculate overall WER and CER
+- [SWIT-15](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-15) — Analyze boundary WER, CMI and speaker errors
+- [SWIT-16](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-16) — Create side-by-side microphone transcription demo
 
-1. Open **SWIT-16**, record `kal meeting hai` (“there is a meeting tomorrow”), and run the same recording through baseline and adapted Whisper.
-2. Read both transcripts aloud and compare them with the reference. Point out any word the model adds, replaces, or drops.
-3. Open **SWIT-14** and **SWIT-15**. Show overall WER and CER, then compare models by boundary WER on the same held-out utterances.
+### Agile lab tasks
 
-**Definition of Done.** Meet the acceptance criteria, attach reproducible evidence, and record a commit or run reference.
-
-**Project team.** Ansh Dixit, Fairy Tyagi, Bhoomi Chauhan, and Manas Nigam.
-
-### Linking GitHub work to Jira
-
-The README records the project history. Jira holds the live backlog, sprint reports, and issue status. After connecting the repository through GitHub for Atlassian, use the Jira key in branch names, commit messages, and pull request titles to link development activity to issues.
-
-| GitHub item | Example |
-| --- | --- |
-| Branch | `SWIT-16-microphone-demo` |
-| Commit | `SWIT-16 Add side-by-side microphone transcription` |
-| Pull request | `SWIT-16 Add microphone comparison demo` |
-
-[GitHub for Atlassian setup and issue linking](https://support.atlassian.com/jira-cloud-administration/docs/integrate-with-github/)
-
-### Proposed follow-up sprint
-
-- **Corpus coverage.** Target 3–5 hours of team-recorded and transcribed speech across accents. Consider Kathbath, IndicSUPERB, and Common Voice for additional coverage.
-- **Training comparison.** On a Colab T4, compare the current curriculum with synthetic code-switched audio while keeping evaluation speakers fixed.
-- **Demo readiness.** Compare errors by accent and CMI. Measure real-time factor as processing time divided by audio duration before exploring streaming.
+- [SWIT-17](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-17) — L1 – Compare Scrum and Kanban boards
+- [SWIT-18](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-18) — L2 – Burndown and Velocity charts
+- [SWIT-19](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-19) — L3 – Kanban CFD and Control Chart
+- [SWIT-20](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-20) — L4 – Jira automation rules
+- [SWIT-21](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-21) — L5 – Advanced JQL filters and subscription
+- [SWIT-22](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-22) — L6 – Custom project dashboard
+- [SWIT-23](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-23) — L7 – Custom workflow statuses and transitions
+- [SWIT-24](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-24) — L8 – Conditions validators and post functions
 
 ## Research reference
 
