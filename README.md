@@ -230,10 +230,10 @@ The review listed three high-priority stories assigned to Fairy Tyagi, totaling 
 
 ### Agile practices and reporting
 
-| Jira issue | Practice | What it tracks | Status at review |
+| Jira issue | Practice | What it tracks | Status |
 | --- | --- | --- | --- |
 | SWIT-17 | Scrum and Kanban | Compare sprint commitments with continuous flow. | Done |
-| SWIT-18–19 | Sprint and flow reports | Review burndown, velocity, cumulative flow, and cycle time with the Control Chart. | To Do |
+| [SWIT-18](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-18), [SWIT-19](https://bennett-team-ectibmpa.atlassian.net/browse/SWIT-19) | Sprint and flow reports | Review burndown, velocity, cumulative flow, and cycle time with the Control Chart. | Done |
 | SWIT-20–22 | Automation and reporting | Configure automation rules, saved JQL filters, a filter subscription, and a dashboard. | Done |
 | SWIT-23–24 | Workflow controls | Customize statuses, transitions, conditions, and validators. | Done |
 
